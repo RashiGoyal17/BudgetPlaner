@@ -31,6 +31,14 @@ namespace BudgetPlaner.Data
                 db.Employees.Add(new Employee { FirstName = "John", LastName = "Doe", EmployeeCode = "EMP001" });
             }
 
+            if (!db.Users.Any())
+            {
+                db.Users.AddRange(
+                    new User { Username = "admin", PasswordHash = "admin123", Role = "Admin" },  // Plaintext for demo; hash in prod
+                    new User { Username = "user", PasswordHash = "user123", Role = "User" }
+                );
+            }
+
             db.SaveChanges();
         }
 

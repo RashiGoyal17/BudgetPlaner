@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\controllers\\budgetplanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:controllers\\budgetplanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\controllers\\statusescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:controllers\\statusescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\controllers\\monthscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:controllers\\monthscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|d:\\angular\\employeebudgetplanner\\budgetplaner\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5067797-59A0-4242-80A9-00B09AF342DD}|BudgetPlaner.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 287,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:20:35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StatusesController.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\StatusesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StatusesController.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\StatusesController.cs",
+              "RelativeToolTip": "Controllers\\StatusesController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:20:55.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BudgetPlansController.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\BudgetPlansController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BudgetPlansController.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\BudgetPlansController.cs",
+              "RelativeToolTip": "Controllers\\BudgetPlansController.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAAwP4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:17:36.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:26:35.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:19:23.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:15:54.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:25:05.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAQwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:04:01.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MonthsController.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\MonthsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MonthsController.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Controllers\\MonthsController.cs",
+              "RelativeToolTip": "Controllers\\MonthsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:20:09.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T15:02:21.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Entities\\User.cs",
+              "ToolTip": "D:\\angular\\EmployeeBudgetPlanner\\BudgetPlaner\\Entities\\User.cs",
+              "RelativeToolTip": "Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:21:35.955Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 113,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

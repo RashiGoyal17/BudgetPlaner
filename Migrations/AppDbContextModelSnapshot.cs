@@ -170,6 +170,24 @@ namespace BudgetPlaner.Migrations
                     b.ToTable("Projects");
                 });
 
+            modelBuilder.Entity("BudgetPlaner.Entities.User", b =>
+                {
+                    b.Property<string>("Username")
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<string>("PasswordHash")
+                        .IsRequired()
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("Role")
+                        .IsRequired()
+                        .HasColumnType("varchar(20)");
+
+                    b.HasKey("Username");
+
+                    b.ToTable("Users");
+                });
+
             modelBuilder.Entity("BudgetPlaner.Entities.BudgetPlan", b =>
                 {
                     b.HasOne("BudgetPlaner.Entities.Employee", "Employee")

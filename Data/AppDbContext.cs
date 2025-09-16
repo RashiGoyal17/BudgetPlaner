@@ -13,6 +13,7 @@ namespace BudgetPlaner.Data
         public DbSet<BudgetPlan> BudgetPlans => Set<BudgetPlan>();
         public DbSet<PlanStatus> PlanStatuses => Set<PlanStatus>();
         public DbSet<MonthLkp> Months => Set<MonthLkp>();
+        public DbSet<User> Users => Set<User>();
 
         protected override void OnModelCreating(ModelBuilder b)
         {
@@ -39,6 +40,7 @@ namespace BudgetPlaner.Data
             {
                 e.HasKey(x => x.StatusId);
                 e.Property(x => x.Name).HasColumnType("varchar(20)");
+
             });
 
             // --- Month Lookup ---
@@ -60,6 +62,14 @@ namespace BudgetPlaner.Data
 
                 e.HasIndex(x => new { x.ProjectId, x.EmployeeId, x.Year, x.MonthId })
                     .IsUnique();
+            });
+
+            b.Entity<User>(e =>
+            {
+                e.HasKey(x => x.Username);
+                e.Property(x => x.Username).HasColumnType("varchar(50)").IsRequired();
+                e.Property(x => x.PasswordHash).HasColumnType("varchar(256)").IsRequired();
+                e.Property(x => x.Role).HasColumnType("varchar(20)").IsRequired();
             });
         }
 

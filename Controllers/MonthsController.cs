@@ -1,10 +1,12 @@
 ﻿using BudgetPlaner.Data;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace BudgetPlaner.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+    //[Authorize(Policy = "UserOnly")]
     public class MonthsController : Controller
     {
 
@@ -14,10 +16,5 @@ namespace BudgetPlaner.Controllers
         [HttpGet]
         public IActionResult Get() =>
             Ok(_db.Months.Select(m => new { m.MonthId, m.Name }).ToList());
-
-        //public IActionResult Index()
-        //{
-        //    return View();
-        //}
     }
 }
